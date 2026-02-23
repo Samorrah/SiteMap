@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Module 5 Project</title>
+
+<style>
+body {
+    background-color: #ffe6f2;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Table styling */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: #fff0f6;
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+    color: #cc0066;
+}
+
+th, td {
+    border: 1px solid #cc6699;
+    padding: 8px;
+}
+
+th {
+    background-color: #ff99cc;
+    color: white;
+}
+
+/* First list styling */
+ul {
+    list-style-type: square;
+    background-color: #ffb3d9;
+    display: inline-block;
+    padding: 15px;
+}
+
+/* Second list styling */
+ol {
+    list-style-type: upper-roman;
+    background-color: #ffcce6;
+    display: inline-block;
+    padding: 15px;
+}
+button {
+    background-color: #ff66b2;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+}
+</style>
+
+<script>
+function showMessage() {
+    document.getElementById("message").innerHTML =
+    "🌸 Thanks for clicking! Have a great day! 💖";
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>🌸 Living Things in My House 🏠</h1>
+
+<!-- Accessible Table -->
+<table>
+    <caption>Household Members and Plants 🌿</caption>
+    <tr>
+        <th scope="col">Category</th>
+        <th scope="col">How Many</th>
+        <th scope="col">Favorite</th>
+    </tr>
+    <tr>
+        <td>Humans</td>
+        <td>5</td>
+        <td>Family Time</td>
+    </tr>
+    <tr>
+        <td>Pets</td>
+        <td>3</td>
+        <td>cats 🐱</td>
+    </tr>
+    <tr>
+        <td>Plants</td>
+        <td>3</td>
+        <td>succulents 🌹</td>
+    </tr>
+    <tr>
+        <td>cats</td>
+        <td>2</td>
+        <td>Atlas the Tabby 🐈</td>
+    </tr>
+    <tr>
+        <td>Birds</td>
+        <td>1</td>
+        <td>Parrot 🦜</td>
+    </tr>
+</table>
+
+<br><br>
+
+<!-- First List -->
+<h2>🌷 Favorite Things</h2>
+<ul>
+    <li>Drawing ✏️</li>
+    <li>Gaming 🎮 </li>
+    <li>Playing with pets 🐾</li>
+</ul>
+
+
+<!-- JavaScript Button -->
+<button onclick="showMessage()">Click Me 💖</button>
+<p id="message"></p>
+
+</body>
+</html>
